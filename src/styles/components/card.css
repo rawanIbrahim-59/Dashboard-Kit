@@ -1,0 +1,40 @@
+.rdk-card {
+  background: var(--rdk-card);
+  border: 1px solid var(--rdk-border);
+  border-radius: var(--rdk-radius);
+  box-shadow: var(--rdk-shadow);
+  transition: background var(--rdk-transition), border-color var(--rdk-transition),
+    box-shadow var(--rdk-transition);
+}
+
+.rdk-card--padding {
+  padding: 24px;
+}
+
+.rdk-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.rdk-card__title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--rdk-text);
+}
+
+.rdk-card__subtitle {
+  font-size: 0.85rem;
+  color: var(--rdk-text-secondary);
+  margin-top: 2px;
+}
+
+.rdk-card__action {
+  flex-shrink: 0;
+}
+
+.rdk-card__body {
+  color: var(--rdk-text);
+}

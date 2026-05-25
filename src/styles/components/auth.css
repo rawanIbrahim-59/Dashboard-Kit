@@ -1,0 +1,45 @@
+.rdk-auth {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--rdk-bg);
+  padding: 24px;
+}
+
+.rdk-auth__card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--rdk-card);
+  border: 1px solid var(--rdk-border);
+  border-radius: var(--rdk-radius);
+  box-shadow: var(--rdk-shadow-lg);
+  padding: 32px;
+}
+
+.rdk-auth__logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.rdk-auth__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--rdk-text);
+  margin-bottom: 4px;
+}
+
+.rdk-auth__subtitle {
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--rdk-text-secondary);
+  margin-bottom: 24px;
+}
+
+.rdk-auth__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

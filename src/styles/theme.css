@@ -1,0 +1,48 @@
+:root {
+  --rdk-primary: #3b82f6;
+  --rdk-primary-hover: #2563eb;
+  --rdk-bg: #f8fafc;
+  --rdk-surface: #ffffff;
+  --rdk-surface-hover: #f1f5f9;
+  --rdk-text: #0f172a;
+  --rdk-text-secondary: #64748b;
+  --rdk-border: #e2e8f0;
+  --rdk-sidebar: #1e293b;
+  --rdk-sidebar-text: #cbd5e1;
+  --rdk-sidebar-hover: #334155;
+  --rdk-navbar: #ffffff;
+  --rdk-card: #ffffff;
+  --rdk-success: #22c55e;
+  --rdk-warning: #f59e0b;
+  --rdk-error: #ef4444;
+  --rdk-info: #3b82f6;
+  --rdk-radius: 8px;
+  --rdk-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --rdk-shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --rdk-sidebar-width: 260px;
+  --rdk-sidebar-collapsed-width: 64px;
+  --rdk-navbar-height: 60px;
+  --rdk-transition: 0.2s ease;
+}
+
+[data-theme='dark'] {
+  --rdk-primary: #60a5fa;
+  --rdk-primary-hover: #3b82f6;
+  --rdk-bg: #0f172a;
+  --rdk-surface: #1e293b;
+  --rdk-surface-hover: #334155;
+  --rdk-text: #f1f5f9;
+  --rdk-text-secondary: #94a3b8;
+  --rdk-border: #334155;
+  --rdk-sidebar: #0f172a;
+  --rdk-sidebar-text: #94a3b8;
+  --rdk-sidebar-hover: #1e293b;
+  --rdk-navbar: #1e293b;
+  --rdk-card: #1e293b;
+  --rdk-success: #4ade80;
+  --rdk-warning: #fbbf24;
+  --rdk-error: #f87171;
+  --rdk-info: #60a5fa;
+  --rdk-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --rdk-shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.3);
+}

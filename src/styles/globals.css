@@ -1,0 +1,55 @@
+@import './theme.css';
+@import './components/sidebar.css';
+@import './components/navbar.css';
+@import './components/card.css';
+@import './components/widget.css';
+@import './components/table.css';
+@import './components/button.css';
+@import './components/auth.css';
+@import './components/toast.css';
+@import './components/modal.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--rdk-bg);
+  color: var(--rdk-text);
+  line-height: 1.6;
+  transition: background-color var(--rdk-transition), color var(--rdk-transition);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rdk-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--rdk-text-secondary);
+}

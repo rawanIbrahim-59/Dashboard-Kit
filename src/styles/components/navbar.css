@@ -1,0 +1,71 @@
+.rdk-navbar {
+  display: flex;
+  align-items: center;
+  height: var(--rdk-navbar-height);
+  padding: 0 24px;
+  background: var(--rdk-navbar);
+  border-bottom: 1px solid var(--rdk-border);
+  gap: 16px;
+  transition: background var(--rdk-transition), border-color var(--rdk-transition);
+}
+
+.rdk-navbar__menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--rdk-text);
+  border-radius: 6px;
+}
+
+.rdk-navbar__menu-btn:hover {
+  background: var(--rdk-surface-hover);
+}
+
+.rdk-navbar__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--rdk-text);
+  flex: 1;
+}
+
+.rdk-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rdk-navbar__user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.rdk-navbar__user:hover {
+  background: var(--rdk-surface-hover);
+}
+
+.rdk-navbar__user-name {
+  font-size: 0.85rem;
+  color: var(--rdk-text);
+}
+
+.rdk-navbar__user-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .rdk-navbar__menu-btn {
+    display: flex;
+  }
+}

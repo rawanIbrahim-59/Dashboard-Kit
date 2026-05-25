@@ -1,0 +1,55 @@
+.rdk-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--rdk-border);
+  border-radius: var(--rdk-radius);
+  background: var(--rdk-card);
+  transition: background var(--rdk-transition), border-color var(--rdk-transition);
+}
+
+.rdk-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rdk-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--rdk-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--rdk-border);
+  background: var(--rdk-surface);
+  white-space: nowrap;
+}
+
+.rdk-table td {
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: var(--rdk-text);
+  border-bottom: 1px solid var(--rdk-border);
+}
+
+.rdk-table tr:last-child td {
+  border-bottom: none;
+}
+
+.rdk-table tbody tr:hover {
+  background: var(--rdk-surface-hover);
+}
+
+.rdk-table__loading,
+.rdk-table__empty {
+  padding: 40px 16px;
+  text-align: center;
+  color: var(--rdk-text-secondary);
+  font-size: 0.9rem;
+}
+
+.rdk-table__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
